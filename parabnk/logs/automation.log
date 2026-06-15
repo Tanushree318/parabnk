@@ -1,0 +1,424 @@
+2026-06-15 09:45:50.951 [main] INFO  com.parabnk.utilities.ConfigReader - Configuration loaded from src/test/resources/config.properties
+2026-06-15 09:45:51.124 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report initialised at test-output/ExtentReport.html
+2026-06-15 09:45:51.125 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE STARTED =====
+2026-06-15 09:45:51.142 [main] INFO  com.parabnk.utilities.DriverManager - Initialising browser: chrome
+2026-06-15 09:45:52.707 [main] INFO  com.parabnk.utilities.DriverManager - Browser initialised successfully.
+2026-06-15 09:45:52.707 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser launched for class: RegisterAndLoginTest
+2026-06-15 09:45:52.719 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testUserRegistration -----
+2026-06-15 09:45:52.732 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Generated credentials -> username: user_1781496952729, password: Pass@6370
+2026-06-15 09:45:52.736 [main] INFO  com.parabnk.pages.RegisterPage - Navigating to: https://parabank.parasoft.com/parabank/register.htm
+2026-06-15 09:45:57.395 [main] INFO  com.parabnk.pages.RegisterPage - Registering new user with username: user_1781496952729
+2026-06-15 09:45:57.398 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Olivia' into: By.id: customer.firstName
+2026-06-15 09:45:57.505 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Lewis' into: By.id: customer.lastName
+2026-06-15 09:45:57.570 [main] INFO  com.parabnk.pages.RegisterPage - Typing '9805 Main Street' into: By.id: customer.address.street
+2026-06-15 09:45:57.644 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Boston' into: By.id: customer.address.city
+2026-06-15 09:45:57.709 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'CA' into: By.id: customer.address.state
+2026-06-15 09:45:57.774 [main] INFO  com.parabnk.pages.RegisterPage - Typing '96948' into: By.id: customer.address.zipCode
+2026-06-15 09:45:57.855 [main] INFO  com.parabnk.pages.RegisterPage - Typing '7598000404' into: By.id: customer.phoneNumber
+2026-06-15 09:45:57.918 [main] INFO  com.parabnk.pages.RegisterPage - Typing '425081561' into: By.id: customer.ssn
+2026-06-15 09:45:57.978 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'user_1781496952729' into: By.id: customer.username
+2026-06-15 09:45:58.051 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@6370' into: By.id: customer.password
+2026-06-15 09:45:58.117 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@6370' into: By.id: repeatedPassword
+2026-06-15 09:45:58.183 [main] INFO  com.parabnk.pages.RegisterPage - Clicking element: By.xpath: //input[@value='Register']
+2026-06-15 09:45:58.653 [main] INFO  com.parabnk.pages.RegisterPage - Registration form submitted.
+2026-06-15 09:46:00.049 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 09:46:00.049 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Registration success message: Your account was created successfully. You are now logged in.
+2026-06-15 09:46:00.067 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 09:46:00.217 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\TC1_Registration_Success_20260615_094600.png
+2026-06-15 09:46:00.217 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testUserRegistration -----
+2026-06-15 09:46:00.217 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLogout -----
+2026-06-15 09:46:00.245 [main] INFO  com.parabnk.pages.HomePage - Clicking 'Log Out'.
+2026-06-15 09:46:00.247 [main] INFO  com.parabnk.pages.HomePage - Clicking element: By.linkText: Log Out
+2026-06-15 09:46:04.814 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - User logged out successfully.
+2026-06-15 09:46:04.816 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLogout -----
+2026-06-15 09:46:04.819 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLoginWithNewUser -----
+2026-06-15 09:46:04.820 [main] INFO  com.parabnk.pages.LoginPage - Logging in as: user_1781496952729
+2026-06-15 09:46:04.820 [main] INFO  com.parabnk.pages.LoginPage - Typing 'user_1781496952729' into: By.name: username
+2026-06-15 09:46:04.910 [main] INFO  com.parabnk.pages.LoginPage - Typing 'Pass@6370' into: By.name: password
+2026-06-15 09:46:04.995 [main] INFO  com.parabnk.pages.LoginPage - Clicking element: By.xpath: //input[@value='Log In']
+2026-06-15 09:46:06.703 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Login successful; Accounts Overview is displayed.
+2026-06-15 09:46:06.821 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\TC3_Login_Success_20260615_094606.png
+2026-06-15 09:46:06.822 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLoginWithNewUser -----
+2026-06-15 09:46:06.823 [main] INFO  com.parabnk.utilities.DriverManager - Quitting browser.
+2026-06-15 09:46:07.016 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser closed for class: RegisterAndLoginTest
+2026-06-15 09:46:07.278 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report flushed to disk.
+2026-06-15 09:46:07.278 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE FINISHED =====
+2026-06-15 09:55:17.177 [main] INFO  com.parabnk.utilities.ConfigReader - Configuration loaded from src/test/resources/config.properties
+2026-06-15 09:55:17.315 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report initialised at test-output/ExtentReport.html
+2026-06-15 09:55:17.315 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE STARTED =====
+2026-06-15 09:55:17.333 [main] INFO  com.parabnk.utilities.DriverManager - Initialising browser: chrome
+2026-06-15 09:55:18.693 [main] INFO  com.parabnk.utilities.DriverManager - Browser initialised successfully.
+2026-06-15 09:55:18.694 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser launched for class: RegisterAndLoginTest
+2026-06-15 09:55:18.706 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testUserRegistration -----
+2026-06-15 09:55:18.721 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Generated credentials -> username: user_1781497518717, password: Pass@3269
+2026-06-15 09:55:18.725 [main] INFO  com.parabnk.pages.RegisterPage - Navigating to: https://parabank.parasoft.com/parabank/register.htm
+2026-06-15 09:55:22.311 [main] INFO  com.parabnk.pages.RegisterPage - Registering new user with username: user_1781497518717
+2026-06-15 09:55:22.312 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Sagar' into: By.id: customer.firstName
+2026-06-15 09:55:22.414 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pandey' into: By.id: customer.lastName
+2026-06-15 09:55:22.477 [main] INFO  com.parabnk.pages.RegisterPage - Typing '5027 Main Street' into: By.id: customer.address.street
+2026-06-15 09:55:22.556 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Meerut' into: By.id: customer.address.city
+2026-06-15 09:55:22.623 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'JK' into: By.id: customer.address.state
+2026-06-15 09:55:22.684 [main] INFO  com.parabnk.pages.RegisterPage - Typing '78311' into: By.id: customer.address.zipCode
+2026-06-15 09:55:22.744 [main] INFO  com.parabnk.pages.RegisterPage - Typing '4972024500' into: By.id: customer.phoneNumber
+2026-06-15 09:55:22.807 [main] INFO  com.parabnk.pages.RegisterPage - Typing '940631894' into: By.id: customer.ssn
+2026-06-15 09:55:22.873 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'user_1781497518717' into: By.id: customer.username
+2026-06-15 09:55:22.945 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@3269' into: By.id: customer.password
+2026-06-15 09:55:23.018 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@3269' into: By.id: repeatedPassword
+2026-06-15 09:55:23.078 [main] INFO  com.parabnk.pages.RegisterPage - Clicking element: By.xpath: //input[@value='Register']
+2026-06-15 09:55:23.510 [main] INFO  com.parabnk.pages.RegisterPage - Registration form submitted.
+2026-06-15 09:55:25.149 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 09:55:25.149 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Registration success message: Your account was created successfully. You are now logged in.
+2026-06-15 09:55:25.178 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 09:55:25.328 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\TC1_Registration_Success_20260615_095525.png
+2026-06-15 09:55:25.334 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testUserRegistration -----
+2026-06-15 09:55:25.337 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLogout -----
+2026-06-15 09:55:25.353 [main] INFO  com.parabnk.pages.HomePage - Clicking 'Log Out'.
+2026-06-15 09:55:25.354 [main] INFO  com.parabnk.pages.HomePage - Clicking element: By.linkText: Log Out
+2026-06-15 09:55:28.912 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - User logged out successfully.
+2026-06-15 09:55:28.913 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLogout -----
+2026-06-15 09:55:28.916 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLoginWithNewUser -----
+2026-06-15 09:55:28.917 [main] INFO  com.parabnk.pages.LoginPage - Logging in as: user_1781497518717
+2026-06-15 09:55:28.917 [main] INFO  com.parabnk.pages.LoginPage - Typing 'user_1781497518717' into: By.name: username
+2026-06-15 09:55:28.970 [main] INFO  com.parabnk.pages.LoginPage - Typing 'Pass@3269' into: By.name: password
+2026-06-15 09:55:29.045 [main] INFO  com.parabnk.pages.LoginPage - Clicking element: By.xpath: //input[@value='Log In']
+2026-06-15 09:55:30.083 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Login successful; Accounts Overview is displayed.
+2026-06-15 09:55:30.201 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\TC3_Login_Success_20260615_095530.png
+2026-06-15 09:55:30.203 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLoginWithNewUser -----
+2026-06-15 09:55:30.204 [main] INFO  com.parabnk.utilities.DriverManager - Quitting browser.
+2026-06-15 09:55:30.422 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser closed for class: RegisterAndLoginTest
+2026-06-15 09:55:30.671 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report flushed to disk.
+2026-06-15 09:55:30.673 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE FINISHED =====
+2026-06-15 09:56:07.625 [main] INFO  com.parabnk.utilities.ConfigReader - Configuration loaded from src/test/resources/config.properties
+2026-06-15 09:56:07.802 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report initialised at test-output/ExtentReport.html
+2026-06-15 09:56:07.803 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE STARTED =====
+2026-06-15 09:56:07.823 [main] INFO  com.parabnk.utilities.DriverManager - Initialising browser: chrome
+2026-06-15 09:56:09.344 [main] INFO  com.parabnk.utilities.DriverManager - Browser initialised successfully.
+2026-06-15 09:56:09.345 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser launched for class: RegisterAndLoginTest
+2026-06-15 09:56:09.361 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testUserRegistration -----
+2026-06-15 09:56:09.383 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Generated credentials -> username: user_1781497569379, password: Pass@5930
+2026-06-15 09:56:09.390 [main] INFO  com.parabnk.pages.RegisterPage - Navigating to: https://parabank.parasoft.com/parabank/register.htm
+2026-06-15 09:56:16.116 [main] INFO  com.parabnk.pages.RegisterPage - Registering new user with username: user_1781497569379
+2026-06-15 09:56:16.116 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Ram' into: By.id: customer.firstName
+2026-06-15 09:56:16.224 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Tiwari' into: By.id: customer.lastName
+2026-06-15 09:56:16.305 [main] INFO  com.parabnk.pages.RegisterPage - Typing '7108 Main Street' into: By.id: customer.address.street
+2026-06-15 09:56:16.393 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Mumbai' into: By.id: customer.address.city
+2026-06-15 09:56:16.474 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'RJ' into: By.id: customer.address.state
+2026-06-15 09:56:16.553 [main] INFO  com.parabnk.pages.RegisterPage - Typing '85298' into: By.id: customer.address.zipCode
+2026-06-15 09:56:16.637 [main] INFO  com.parabnk.pages.RegisterPage - Typing '7638339360' into: By.id: customer.phoneNumber
+2026-06-15 09:56:16.712 [main] INFO  com.parabnk.pages.RegisterPage - Typing '190167151' into: By.id: customer.ssn
+2026-06-15 09:56:16.789 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'user_1781497569379' into: By.id: customer.username
+2026-06-15 09:56:16.868 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@5930' into: By.id: customer.password
+2026-06-15 09:56:16.940 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@5930' into: By.id: repeatedPassword
+2026-06-15 09:56:17.013 [main] INFO  com.parabnk.pages.RegisterPage - Clicking element: By.xpath: //input[@value='Register']
+2026-06-15 09:56:17.465 [main] INFO  com.parabnk.pages.RegisterPage - Registration form submitted.
+2026-06-15 09:56:19.441 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 09:56:19.443 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Registration success message: Your account was created successfully. You are now logged in.
+2026-06-15 09:56:19.469 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 09:56:19.615 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\TC1_Registration_Success_20260615_095619.png
+2026-06-15 09:56:19.622 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testUserRegistration -----
+2026-06-15 09:56:19.626 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLogout -----
+2026-06-15 09:56:19.650 [main] INFO  com.parabnk.pages.HomePage - Clicking 'Log Out'.
+2026-06-15 09:56:19.650 [main] INFO  com.parabnk.pages.HomePage - Clicking element: By.linkText: Log Out
+2026-06-15 09:56:23.459 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - User logged out successfully.
+2026-06-15 09:56:23.462 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLogout -----
+2026-06-15 09:56:23.464 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLoginWithNewUser -----
+2026-06-15 09:56:23.465 [main] INFO  com.parabnk.pages.LoginPage - Logging in as: user_1781497569379
+2026-06-15 09:56:23.465 [main] INFO  com.parabnk.pages.LoginPage - Typing 'user_1781497569379' into: By.name: username
+2026-06-15 09:56:23.546 [main] INFO  com.parabnk.pages.LoginPage - Typing 'Pass@5930' into: By.name: password
+2026-06-15 09:56:23.619 [main] INFO  com.parabnk.pages.LoginPage - Clicking element: By.xpath: //input[@value='Log In']
+2026-06-15 09:56:25.245 [main] ERROR com.parabnk.tests.RegisterAndLoginTest - Test FAILED: testLoginWithNewUser
+org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=149.0.7827.103)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [10dbc8dac9ccf6c65b7be7486a81492c, clickElement {id=f.2CABD2DEFADB338285F6480AC87AB74C.d.0270504CE518ADC81C7CDFA1B15F6C3D.e.84}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.103, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\TANUSH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62028}, goog:processID: 18540, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62028/devtoo..., se:cdpVersion: 149.0.7827.103, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (10dbc8dac9ccf6c65b7be7486a81492c)] -> xpath: //input[@value='Log In']]
+Session ID: 10dbc8dac9ccf6c65b7be7486a81492c
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76) ~[selenium-remote-driver-4.27.0.jar:?]
+	at com.parabnk.pages.BasePage.click(BasePage.java:38) ~[classes/:?]
+	at com.parabnk.pages.LoginPage.login(LoginPage.java:35) ~[classes/:?]
+	at com.parabnk.tests.RegisterAndLoginTest.testLoginWithNewUser(RegisterAndLoginTest.java:93) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134) ~[testng-7.10.2.jar:7.10.2]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:739) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestRunner.run(TestRunner.java:614) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuites(TestNG.java:1112) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.run(TestNG.java:1079) [testng-7.10.2.jar:7.10.2]
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
+2026-06-15 09:56:26.023 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\testLoginWithNewUser_FAILURE_20260615_095625.png
+2026-06-15 09:56:26.024 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLoginWithNewUser -----
+2026-06-15 09:56:26.025 [main] INFO  com.parabnk.utilities.DriverManager - Quitting browser.
+2026-06-15 09:56:26.270 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser closed for class: RegisterAndLoginTest
+2026-06-15 09:56:26.663 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report flushed to disk.
+2026-06-15 09:56:26.663 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE FINISHED =====
+2026-06-15 09:57:29.087 [main] INFO  com.parabnk.utilities.ConfigReader - Configuration loaded from src/test/resources/config.properties
+2026-06-15 09:57:29.258 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report initialised at test-output/ExtentReport.html
+2026-06-15 09:57:29.258 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE STARTED =====
+2026-06-15 09:57:29.279 [main] INFO  com.parabnk.utilities.DriverManager - Initialising browser: chrome
+2026-06-15 09:57:31.114 [main] INFO  com.parabnk.utilities.DriverManager - Browser initialised successfully.
+2026-06-15 09:57:31.114 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser launched for class: RegisterAndLoginTest
+2026-06-15 09:57:31.135 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testUserRegistration -----
+2026-06-15 09:57:31.159 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Generated credentials -> username: user_1781497651153, password: Pass@2096
+2026-06-15 09:57:31.166 [main] INFO  com.parabnk.pages.RegisterPage - Navigating to: https://parabank.parasoft.com/parabank/register.htm
+2026-06-15 09:57:36.194 [main] INFO  com.parabnk.pages.RegisterPage - Registering new user with username: user_1781497651153
+2026-06-15 09:57:36.194 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Khushi' into: By.id: customer.firstName
+2026-06-15 09:57:36.319 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Singh' into: By.id: customer.lastName
+2026-06-15 09:57:36.408 [main] INFO  com.parabnk.pages.RegisterPage - Typing '6286 Main Street' into: By.id: customer.address.street
+2026-06-15 09:57:36.491 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Gujrat' into: By.id: customer.address.city
+2026-06-15 09:57:36.569 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'RJ' into: By.id: customer.address.state
+2026-06-15 09:57:36.649 [main] INFO  com.parabnk.pages.RegisterPage - Typing '74662' into: By.id: customer.address.zipCode
+2026-06-15 09:57:36.726 [main] INFO  com.parabnk.pages.RegisterPage - Typing '2616508225' into: By.id: customer.phoneNumber
+2026-06-15 09:57:36.799 [main] INFO  com.parabnk.pages.RegisterPage - Typing '955366232' into: By.id: customer.ssn
+2026-06-15 09:57:36.878 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'user_1781497651153' into: By.id: customer.username
+2026-06-15 09:57:36.956 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@2096' into: By.id: customer.password
+2026-06-15 09:57:37.033 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@2096' into: By.id: repeatedPassword
+2026-06-15 09:57:37.120 [main] INFO  com.parabnk.pages.RegisterPage - Clicking element: By.xpath: //input[@value='Register']
+2026-06-15 09:57:39.085 [main] INFO  com.parabnk.pages.RegisterPage - Registration form submitted.
+2026-06-15 09:57:39.160 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 09:57:39.160 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Registration success message: Your account was created successfully. You are now logged in.
+2026-06-15 09:57:39.186 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 09:57:39.346 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\TC1_Registration_Success_20260615_095739.png
+2026-06-15 09:57:39.352 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testUserRegistration -----
+2026-06-15 09:57:39.358 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLogout -----
+2026-06-15 09:57:39.389 [main] INFO  com.parabnk.pages.HomePage - Clicking 'Log Out'.
+2026-06-15 09:57:39.390 [main] INFO  com.parabnk.pages.HomePage - Clicking element: By.linkText: Log Out
+2026-06-15 09:57:41.350 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - User logged out successfully.
+2026-06-15 09:57:41.353 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLogout -----
+2026-06-15 09:57:41.355 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLoginWithNewUser -----
+2026-06-15 09:57:41.356 [main] INFO  com.parabnk.pages.LoginPage - Logging in as: user_1781497651153
+2026-06-15 09:57:41.357 [main] INFO  com.parabnk.pages.LoginPage - Typing 'user_1781497651153' into: By.name: username
+2026-06-15 09:57:41.431 [main] INFO  com.parabnk.pages.LoginPage - Typing 'Pass@2096' into: By.name: password
+2026-06-15 09:57:41.510 [main] INFO  com.parabnk.pages.LoginPage - Clicking element: By.xpath: //input[@value='Log In']
+2026-06-15 09:57:43.995 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Login successful; Accounts Overview is displayed.
+2026-06-15 09:57:44.130 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\TC3_Login_Success_20260615_095743.png
+2026-06-15 09:57:44.132 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLoginWithNewUser -----
+2026-06-15 09:57:44.134 [main] INFO  com.parabnk.utilities.DriverManager - Quitting browser.
+2026-06-15 09:57:46.145 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser closed for class: RegisterAndLoginTest
+2026-06-15 09:57:46.472 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report flushed to disk.
+2026-06-15 09:57:46.472 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE FINISHED =====
+2026-06-15 09:59:23.464 [main] INFO  com.parabnk.utilities.ConfigReader - Configuration loaded from src/test/resources/config.properties
+2026-06-15 09:59:23.610 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report initialised at test-output/ExtentReport.html
+2026-06-15 09:59:23.611 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE STARTED =====
+2026-06-15 09:59:23.628 [main] INFO  com.parabnk.utilities.DriverManager - Initialising browser: chrome
+2026-06-15 09:59:25.101 [main] INFO  com.parabnk.utilities.DriverManager - Browser initialised successfully.
+2026-06-15 09:59:25.102 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser launched for class: RegisterAndLoginTest
+2026-06-15 09:59:25.113 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testUserRegistration -----
+2026-06-15 09:59:25.127 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Generated credentials -> username: user_1781497765124, password: Pass@1303
+2026-06-15 09:59:25.131 [main] INFO  com.parabnk.pages.RegisterPage - Navigating to: https://parabank.parasoft.com/parabank/register.htm
+2026-06-15 09:59:28.980 [main] INFO  com.parabnk.pages.RegisterPage - Registering new user with username: user_1781497765124
+2026-06-15 09:59:28.981 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Anjali' into: By.id: customer.firstName
+2026-06-15 09:59:29.076 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Rai' into: By.id: customer.lastName
+2026-06-15 09:59:29.170 [main] INFO  com.parabnk.pages.RegisterPage - Typing '9625 Main Street' into: By.id: customer.address.street
+2026-06-15 09:59:29.257 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Meerut' into: By.id: customer.address.city
+2026-06-15 09:59:29.347 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'RJ' into: By.id: customer.address.state
+2026-06-15 09:59:29.413 [main] INFO  com.parabnk.pages.RegisterPage - Typing '41533' into: By.id: customer.address.zipCode
+2026-06-15 09:59:29.486 [main] INFO  com.parabnk.pages.RegisterPage - Typing '6271854038' into: By.id: customer.phoneNumber
+2026-06-15 09:59:29.553 [main] INFO  com.parabnk.pages.RegisterPage - Typing '978688616' into: By.id: customer.ssn
+2026-06-15 09:59:29.618 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'user_1781497765124' into: By.id: customer.username
+2026-06-15 09:59:29.684 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@1303' into: By.id: customer.password
+2026-06-15 09:59:29.746 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@1303' into: By.id: repeatedPassword
+2026-06-15 09:59:29.809 [main] INFO  com.parabnk.pages.RegisterPage - Clicking element: By.xpath: //input[@value='Register']
+2026-06-15 09:59:30.242 [main] INFO  com.parabnk.pages.RegisterPage - Registration form submitted.
+2026-06-15 09:59:33.540 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 09:59:33.540 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Registration success message: Your account was created successfully. You are now logged in.
+2026-06-15 09:59:33.558 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 09:59:33.672 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\TC1_Registration_Success_20260615_095933.png
+2026-06-15 09:59:33.676 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testUserRegistration -----
+2026-06-15 09:59:33.680 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLogout -----
+2026-06-15 09:59:33.697 [main] INFO  com.parabnk.pages.HomePage - Clicking 'Log Out'.
+2026-06-15 09:59:33.697 [main] INFO  com.parabnk.pages.HomePage - Clicking element: By.linkText: Log Out
+2026-06-15 09:59:36.059 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - User logged out successfully.
+2026-06-15 09:59:36.060 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLogout -----
+2026-06-15 09:59:36.062 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLoginWithNewUser -----
+2026-06-15 09:59:36.063 [main] INFO  com.parabnk.pages.LoginPage - Logging in as: user_1781497765124
+2026-06-15 09:59:36.064 [main] INFO  com.parabnk.pages.LoginPage - Typing 'user_1781497765124' into: By.name: username
+2026-06-15 09:59:36.119 [main] INFO  com.parabnk.pages.LoginPage - Typing 'Pass@1303' into: By.name: password
+2026-06-15 09:59:36.181 [main] INFO  com.parabnk.pages.LoginPage - Clicking element: By.xpath: //input[@value='Log In']
+2026-06-15 09:59:37.837 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Login successful; Accounts Overview is displayed.
+2026-06-15 09:59:37.961 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\TC3_Login_Success_20260615_095937.png
+2026-06-15 09:59:37.965 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLoginWithNewUser -----
+2026-06-15 09:59:37.966 [main] INFO  com.parabnk.utilities.DriverManager - Quitting browser.
+2026-06-15 09:59:38.136 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser closed for class: RegisterAndLoginTest
+2026-06-15 09:59:38.378 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report flushed to disk.
+2026-06-15 09:59:38.379 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE FINISHED =====
+2026-06-15 11:24:52.066 [main] INFO  com.parabnk.utilities.ConfigReader - Configuration loaded from src/test/resources/config.properties
+2026-06-15 11:24:52.289 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report initialised at test-output/ExtentReport.html
+2026-06-15 11:24:52.289 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE STARTED =====
+2026-06-15 11:24:52.319 [main] INFO  com.parabnk.utilities.DriverManager - Initialising browser: chrome
+2026-06-15 11:24:55.696 [main] INFO  com.parabnk.utilities.DriverManager - Browser initialised successfully.
+2026-06-15 11:24:55.697 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser launched for class: RegisterAndLoginTest
+2026-06-15 11:24:55.718 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testUserRegistration -----
+2026-06-15 11:24:55.742 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Generated credentials -> username: user_1781502895736, password: Pass@7382
+2026-06-15 11:24:55.756 [main] INFO  com.parabnk.pages.RegisterPage - Navigating to: https://parabank.parasoft.com/parabank/register.htm
+2026-06-15 11:24:59.303 [main] INFO  com.parabnk.pages.RegisterPage - Registering new user with username: user_1781502895736
+2026-06-15 11:24:59.304 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Tanushree' into: By.id: customer.firstName
+2026-06-15 11:24:59.498 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Verma' into: By.id: customer.lastName
+2026-06-15 11:24:59.612 [main] INFO  com.parabnk.pages.RegisterPage - Typing '2439 Main Street' into: By.id: customer.address.street
+2026-06-15 11:24:59.733 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Meerut' into: By.id: customer.address.city
+2026-06-15 11:24:59.854 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'MH' into: By.id: customer.address.state
+2026-06-15 11:24:59.961 [main] INFO  com.parabnk.pages.RegisterPage - Typing '37219' into: By.id: customer.address.zipCode
+2026-06-15 11:25:00.069 [main] INFO  com.parabnk.pages.RegisterPage - Typing '3672339225' into: By.id: customer.phoneNumber
+2026-06-15 11:25:00.179 [main] INFO  com.parabnk.pages.RegisterPage - Typing '331438398' into: By.id: customer.ssn
+2026-06-15 11:25:00.289 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'user_1781502895736' into: By.id: customer.username
+2026-06-15 11:25:00.406 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@7382' into: By.id: customer.password
+2026-06-15 11:25:00.536 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@7382' into: By.id: repeatedPassword
+2026-06-15 11:25:00.644 [main] INFO  com.parabnk.pages.RegisterPage - Clicking element: By.xpath: //input[@value='Register']
+2026-06-15 11:25:01.142 [main] INFO  com.parabnk.pages.RegisterPage - Registration form submitted.
+2026-06-15 11:25:04.354 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 11:25:04.355 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Registration success message: Your account was created successfully. You are now logged in.
+2026-06-15 11:25:04.394 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 11:25:04.595 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\TC1_Registration_Success_20260615_112504.png
+2026-06-15 11:25:04.602 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testUserRegistration -----
+2026-06-15 11:25:04.608 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLogout -----
+2026-06-15 11:25:04.632 [main] INFO  com.parabnk.pages.HomePage - Clicking 'Log Out'.
+2026-06-15 11:25:04.633 [main] INFO  com.parabnk.pages.HomePage - Clicking element: By.linkText: Log Out
+2026-06-15 11:25:06.787 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - User logged out successfully.
+2026-06-15 11:25:06.791 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLogout -----
+2026-06-15 11:25:06.793 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLoginWithNewUser -----
+2026-06-15 11:25:06.798 [main] INFO  com.parabnk.pages.LoginPage - Logging in as: user_1781502895736
+2026-06-15 11:25:06.799 [main] INFO  com.parabnk.pages.LoginPage - Typing 'user_1781502895736' into: By.name: username
+2026-06-15 11:25:06.924 [main] INFO  com.parabnk.pages.LoginPage - Typing 'Pass@7382' into: By.name: password
+2026-06-15 11:25:07.047 [main] INFO  com.parabnk.pages.LoginPage - Clicking element: By.xpath: //input[@value='Log In']
+2026-06-15 11:25:09.582 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Login successful; Accounts Overview is displayed.
+2026-06-15 11:25:09.742 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\TC3_Login_Success_20260615_112509.png
+2026-06-15 11:25:09.744 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLoginWithNewUser -----
+2026-06-15 11:25:09.745 [main] INFO  com.parabnk.utilities.DriverManager - Quitting browser.
+2026-06-15 11:25:10.017 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser closed for class: RegisterAndLoginTest
+2026-06-15 11:25:10.421 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report flushed to disk.
+2026-06-15 11:25:10.423 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE FINISHED =====
+2026-06-15 13:02:41.190 [main] INFO  com.parabnk.utilities.ConfigReader - Configuration loaded from src/test/resources/config.properties
+2026-06-15 13:02:41.384 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report initialised at test-output/ExtentReport.html
+2026-06-15 13:02:41.385 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE STARTED =====
+2026-06-15 13:02:41.406 [main] INFO  com.parabnk.utilities.DriverManager - Initialising browser: chrome
+2026-06-15 13:02:43.970 [main] INFO  com.parabnk.utilities.DriverManager - Browser initialised successfully.
+2026-06-15 13:02:43.971 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser launched for class: RegisterAndLoginTest
+2026-06-15 13:02:43.984 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testUserRegistration -----
+2026-06-15 13:02:44.001 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Generated credentials -> username: user_1781508763997, password: Pass@8579
+2026-06-15 13:02:44.006 [main] INFO  com.parabnk.pages.RegisterPage - Navigating to: https://parabank.parasoft.com/parabank/register.htm
+2026-06-15 13:02:56.500 [main] INFO  com.parabnk.pages.RegisterPage - Registering new user with username: user_1781508763997
+2026-06-15 13:02:56.501 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Khushi' into: By.id: customer.firstName
+2026-06-15 13:02:56.617 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Mishra' into: By.id: customer.lastName
+2026-06-15 13:02:56.695 [main] INFO  com.parabnk.pages.RegisterPage - Typing '6635 Main Street' into: By.id: customer.address.street
+2026-06-15 13:02:56.777 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Mumbai' into: By.id: customer.address.city
+2026-06-15 13:02:56.856 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'JK' into: By.id: customer.address.state
+2026-06-15 13:02:56.928 [main] INFO  com.parabnk.pages.RegisterPage - Typing '63510' into: By.id: customer.address.zipCode
+2026-06-15 13:02:56.999 [main] INFO  com.parabnk.pages.RegisterPage - Typing '1340611249' into: By.id: customer.phoneNumber
+2026-06-15 13:02:57.072 [main] INFO  com.parabnk.pages.RegisterPage - Typing '569013822' into: By.id: customer.ssn
+2026-06-15 13:02:57.173 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'user_1781508763997' into: By.id: customer.username
+2026-06-15 13:02:57.252 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@8579' into: By.id: customer.password
+2026-06-15 13:02:57.325 [main] INFO  com.parabnk.pages.RegisterPage - Typing 'Pass@8579' into: By.id: repeatedPassword
+2026-06-15 13:02:57.397 [main] INFO  com.parabnk.pages.RegisterPage - Clicking element: By.xpath: //input[@value='Register']
+2026-06-15 13:03:05.368 [main] INFO  com.parabnk.pages.RegisterPage - Registration form submitted.
+2026-06-15 13:03:05.425 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 13:03:05.427 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Registration success message: Your account was created successfully. You are now logged in.
+2026-06-15 13:03:05.448 [main] INFO  com.parabnk.pages.RegisterPage - Read text 'Your account was created successfully. You are now logged in.' from: By.xpath: //p[contains(text(),'Your account was created successfully')]
+2026-06-15 13:03:05.587 [main] INFO  com.parabnk.utilities.ScreenshotUtils - Screenshot saved: C:\Users\TANUSHREE\eclipse-workspace\parabnk\test-output\screenshots\TC1_Registration_Success_20260615_130305.png
+2026-06-15 13:03:05.594 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testUserRegistration -----
+2026-06-15 13:03:05.599 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLogout -----
+2026-06-15 13:03:05.617 [main] INFO  com.parabnk.pages.HomePage - Clicking 'Log Out'.
+2026-06-15 13:03:05.617 [main] INFO  com.parabnk.pages.HomePage - Clicking element: By.linkText: Log Out
+2026-06-15 13:03:18.500 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - User logged out successfully.
+2026-06-15 13:03:18.502 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Finished test: testLogout -----
+2026-06-15 13:03:18.504 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ----- Starting test: testLoginWithNewUser -----
+2026-06-15 13:03:18.505 [main] INFO  com.parabnk.pages.LoginPage - Logging in as: user_1781508763997
+2026-06-15 13:03:18.505 [main] INFO  com.parabnk.pages.LoginPage - Typing 'user_1781508763997' into: By.name: username
+2026-06-15 13:03:18.580 [main] INFO  com.parabnk.pages.LoginPage - Typing 'Pass@8579' into: By.name: password
+2026-06-15 13:03:18.657 [main] INFO  com.parabnk.pages.LoginPage - Clicking element: By.xpath: //input[@value='Log In']
+2026-06-15 13:04:05.452 [main] ERROR com.parabnk.tests.RegisterAndLoginTest - Test FAILED: testLoginWithNewUser
+org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=149.0.7827.103)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [de4823a32b137eb2847021652844c2c9, findElements {value=Log Out, using=link text}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.103, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\TANUSH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49811}, goog:processID: 31260, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49811/devtoo..., se:cdpVersion: 149.0.7827.103, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: de4823a32b137eb2847021652844c2c9
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElements(ElementLocation.java:182) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElements(ElementLocation.java:103) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElements(RemoteWebDriver.java:381) ~[selenium-remote-driver-4.27.0.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElements(RemoteWebDriver.java:375) ~[selenium-remote-driver-4.27.0.jar:?]
+	at com.parabnk.pages.BasePage.isPresent(BasePage.java:72) ~[classes/:?]
+	at com.parabnk.pages.HomePage.isUserLoggedIn(HomePage.java:30) ~[classes/:?]
+	at com.parabnk.tests.RegisterAndLoginTest.testLoginWithNewUser(RegisterAndLoginTest.java:100) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154) ~[testng-7.10.2.jar:7.10.2]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134) ~[testng-7.10.2.jar:7.10.2]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:739) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestRunner.run(TestRunner.java:614) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.10.2.jar:7.10.2]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.runSuites(TestNG.java:1112) [testng-7.10.2.jar:7.10.2]
+	at org.testng.TestNG.run(TestNG.java:1079) [testng-7.10.2.jar:7.10.2]
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
+2026-06-15 13:04:05.630 [main] INFO  com.parabnk.utilities.DriverManager - Quitting browser.
+2026-06-15 13:04:05.676 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - Browser closed for class: RegisterAndLoginTest
+2026-06-15 13:04:06.004 [main] INFO  com.parabnk.utilities.ExtentManager - Extent report flushed to disk.
+2026-06-15 13:04:06.006 [main] INFO  com.parabnk.tests.RegisterAndLoginTest - ===== TEST SUITE FINISHED =====
